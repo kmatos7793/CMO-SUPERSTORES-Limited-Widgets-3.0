@@ -45,6 +45,7 @@ body {
 
 .logo img {
   width: var(--logo-width);
+  filter: brightness(0) saturate(100%) invert(17%) sepia(98%) saturate(7452%) hue-rotate(326deg) brightness(108%) contrast(102%);
 }
 
 .wrapper {
