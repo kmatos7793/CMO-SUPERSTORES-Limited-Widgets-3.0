@@ -3,7 +3,7 @@ import { CopyToClipboard } from "react-copy-to-clipboard";
 
 function ScriptClipBoard() {
   const [value, setValue] = useState(`
-  <script src="https://cdn-widgetsrepository.yotpo.com/v1/loader/OwxfUNE4PDgE9rmm0oMaJ4uFp3cmTg8ZhUJnRgKE" async></script>
+  <script src="https://cdn-widgetsrepository.yotpo.com/v1/loader/0lwLZBeDSBMFDPaNy3PGnEjfsyJgVEcnxFx7qrr3" async></script>
     `);
   const [isCopied, setCopied] = useState(false);
 
